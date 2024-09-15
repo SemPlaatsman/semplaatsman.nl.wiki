@@ -10,8 +10,6 @@
 * [Email System](Email-System)
 * [Hosting and Deployment](Hosting-and-Deployment)
 * [Configuration and Customization](Configuration-and-Customization)
-* [Development Guide](Development-Guide)
-* [Troubleshooting](Troubleshooting)
 * [Contributing](Contributing)
 * [Appendix](Appendix)
 * [Diagrams](Diagrams)
