@@ -1,1 +1,2 @@
-Overview of the wiki and navigation guide
+* Overview of the wiki
+* Navigation guide
