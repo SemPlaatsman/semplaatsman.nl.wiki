@@ -2,7 +2,7 @@
 
 * [Home](Home)
 * [Project Overview and Insights](Project-Overview-and-Insights)
-  * [The Journey: From HTML/CSS/JS to React](Project-Journey)
+  * [Project Journey](Project-Journey)
   * [Challenges and Lessons Learned](Challenges-and-Lessons)
 * [Getting Started](Getting-Started)
 * [Project Architecture](Project-Architecture)
