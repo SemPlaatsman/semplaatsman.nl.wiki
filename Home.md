@@ -1,1 +1,1 @@
-Welcome to the semplaatsman.nl wiki!
+Overview of the wiki and navigation guide
