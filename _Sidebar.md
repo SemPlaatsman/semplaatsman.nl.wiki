@@ -1,0 +1,18 @@
+# semplaatsman.nl Wiki
+
+* [Home](Home)
+* [Project Overview and Insights](Project-Overview-and-Insights)
+* [Getting Started](Getting-Started)
+* [Project Architecture](Project-Architecture)
+* [Core Technologies](Core-Technologies)
+* [Features](Features)
+* [Pages](Pages)
+* [Email System](Email-System)
+* [Hosting and Deployment](Hosting-and-Deployment)
+* [Configuration and Customization](Configuration-and-Customization)
+* [Development Guide](Development-Guide)
+* [Troubleshooting](Troubleshooting)
+* [Contributing](Contributing)
+* [Appendix](Appendix)
+* [Diagrams](Diagrams)
+* [Service Setup Guides](Service-Setup-Guides)
