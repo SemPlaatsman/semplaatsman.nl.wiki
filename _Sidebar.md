@@ -16,7 +16,6 @@
 * [Email System](Email-System)
 * [Hosting and Deployment](Hosting-and-Deployment)
 * [Configuration and Customization](Configuration-and-Customization)
-* [Contributing](Contributing)
 * [Appendix](Appendix)
 * [Diagrams](Diagrams)
 * [Service Setup Guides](Service-Setup-Guides)

@@ -6,7 +6,7 @@ Before you begin, ensure you have:
 
 - The latest version of [Node.js](https://nodejs.org/en) and npm
 - [Git](https://git-scm.com/downloads) installed on your machine
-- (Optional) Read our [Contributing Guidelines](CONTRIBUTING.md) if you're looking to contribute
+- (Optional) Read our [Contributing Guidelines](https://github.com/SemPlaatsman/semplaatsman.nl/blob/main/CONTRIBUTING.md) if you're looking to contribute
 
 ## Installation
 
