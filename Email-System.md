@@ -8,6 +8,8 @@ The email system follows a specific flow to ensure secure and efficient communic
 
 ![Email Architecture Diagram](./assets/Email%20Architecture.webp)
 
+> Some icons used in the Email Architecture Diagram are provided by [Flaticon](https://www.flaticon.com/).
+
 The process can be divided into 8 steps:
 
 1. A sender submits a message through the contact form on the website.

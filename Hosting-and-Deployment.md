@@ -4,13 +4,31 @@ The semplaatsman.nl portfolio uses a combination of services for hosting and dep
 
 ## Hosting Architecture
 
+This diagram illustrates the interaction between GitHub, Cloudflare, and Namecheap in hosting and serving the semplaatsman.nl website.
+
 ![Hosting Architecture Diagram](./assets/Hosting%20Architecture.webp)
 
-The hosting setup involves three main components:
+> Some icons used in the Hosting Architecture Diagram are provided by [Flaticon](https://www.flaticon.com/).
 
-1. **GitHub Pages**: Hosts the static files of the built React application.
-2. **Cloudflare**: Acts as a CDN and manages DNS, improving performance and providing additional security features.
-3. **Namecheap**: Serves as the domain registrar.
+[Download as .drawio file](./assets/Hosting%20Architecture.drawio)
+
+This process can be divided into 9 steps:
+
+Prerequisites:
+<ol type="A">
+    <li>Namecheap points the domain to Cloudflare's nameservers</li>
+</ol>
+
+Process steps:
+1. Developer pushes code to GitHub repository
+2. GitHub Actions is triggered to build the website
+3. Built files are deployed to GitHub Pages
+4. User requests the website through your custom domain
+5. Request goes through Cloudflare DNS
+6. Cloudflare CDN checks for cached content
+7. If not cached, Cloudflare requests content from GitHub Pages
+8. GitHub Pages serves the website content to Cloudflare CDN
+9. Cloudflare CDN delivers the content to the User
 
 This architecture offers several advantages:
 - Free hosting through GitHub Pages
