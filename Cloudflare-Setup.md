@@ -29,6 +29,37 @@
     - Opportunistic Encryption: ✅
     - TLS 1.3: ✅
     - Automatic HTTPS Rewrites: ✅
+- Security
+    - Security Level: High
+    - Browser Integrity Check: ✅
+    - WAF Rules:
+        - Block Suspicious User Agents:
+            - Rule name: Block Suspicious User Agents
+            - Expression: 
+                ```
+                (http.user_agent contains "curl" or
+                http.user_agent contains "wget" or
+                http.user_agent contains "python" or
+                http.user_agent contains "ruby" or
+                http.user_agent contains "perl" or
+                http.user_agent contains "postman" or
+                http.user_agent contains "insomnia" or
+                http.user_agent contains "got" or
+                http.user_agent contains "axios" or
+                http.user_agent contains "http" or
+                http.user_agent contains "go-http-client" or
+                http.user_agent eq "")
+                and not cf.client.bot
+                ```
+            - Action: Block
+        - Protect Contact Page:
+            - Rule name: Protect Contact Page
+            - Expression:
+                ```
+                (http.request.uri.path contains "/contact" and http.user_agent eq "")
+                ```
+            - Action: Managed Challenge
+
 
 Here is also a detailed tabular overview of my Cloudflare DNS table:
 
