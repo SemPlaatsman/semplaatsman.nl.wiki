@@ -23,7 +23,7 @@
 13. Go to the "Accounts and Import" tab.
 14. In the "Send mail as" section, click on "Add another email address".
 15. Add your SMTP details (I personally chose port 465, which is for encrypted SSL traffic).
-16. Make sure to select "Secured connection using TLS".
+16. Make sure to select "Secured connection using SSL".
 17. Click "Add Account".
 18. Gmail will send a verification code to the email address you're adding. Check your inbox and enter the code in Gmail to complete the verification process.
 19. Once verified, you can now send emails from Gmail using your Mailgun email address.
