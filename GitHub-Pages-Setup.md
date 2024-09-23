@@ -1,5 +1,9 @@
 # GitHub Pages Setup
 
+> 💡 This guide assumes you've already followed the following two articles for connecting your domain to GitHub Pages:
+> - [Verifying your custom domain for GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages)
+> - [Managing a custom domain for your GitHub Pages site](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
+
 ## Installation Guide
 
 1. Go to [GitHub](https://github.com/) and sign in to your account.
@@ -11,9 +15,6 @@
 7. (Optional) If using a custom domain, verify it through DNS records (See the [Cloudflare Setup Guide](Cloudflare-Setup)).
 8. (Optional) If using a custom domain, select the "Enforce HTTPS" option (I was personally not able to enable this but I have already enforced HTTPS through Cloudflare anyway).
 9. Click "Save".
-
-Additional information:
-- [Managing a custom domain for your GitHub Pages site](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
 
 ## Configuration Options
 
