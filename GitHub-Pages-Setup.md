@@ -29,5 +29,6 @@ Additional information:
         - `EMAILJS_PUBLIC_KEY` (from `.env`)
         - `EMAILJS_SERVICE_ID` (from `.env`)
         - `EMAILJS_TEMPLATE_ID` (from `.env`)
+        - `RECAPTCHA_SITE_KEY` (from `.env`)
 
 For more information on why the `.env` values need to be copied as GitHub repository secrets, see [this StackOverflow answer](https://stackoverflow.com/a/59320508/18598382).
