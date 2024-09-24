@@ -25,6 +25,9 @@
     - Status checks that are required:
         - `lint` (from GitHub Actions)
         - `build` (from GitHub Actions)
+- Actions > General
+    - Actions permissions: Allow all actions and reusable workflows
+    - Workflow permissions: Read and write permissions
 - Actions secrets and variables:
     - Repository secrets:
         - `EMAILJS_PUBLIC_KEY` (from `.env`)
