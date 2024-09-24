@@ -42,6 +42,10 @@ Content structure:
 4. `{{common_regards}}` (Closing salutation)
 5. `{{config_domain}}` (Your website domain)
 
+Settings:
+- Enable reCAPTCHA V2 verification: ✅
+- reCAPTCHA Secret Key: Obtain this by following the [reCAPTCHA Setup Guide](reCAPTCHA-Setup)
+
 The template also has a Linked Auto-Reply email configured, which triggers the Auto-Reply Template.
 
 ### Auto-Reply Template
