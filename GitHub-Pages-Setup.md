@@ -18,7 +18,7 @@
 
 ## Configuration Options
 
-- Branch protection rules:
+- Branch protection rules (classic):
     - Branch name pattern: `main`
     - Require a pull request before merging: ✅
     - Require status checks to pass before merging: ✅
