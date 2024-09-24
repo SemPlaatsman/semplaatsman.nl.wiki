@@ -10,11 +10,12 @@
    - Enter your domain name (e.g., mg.yourdomain.com).
    - Follow the DNS verification steps provided (See the [Cloudflare Setup Guide](Cloudflare-Setup)).
 5. Once verified, note down your API key and domain details.
-6. Go to Send > Sending > Domain settings.
-7. Go to SMTP credentials.
-8. Click "Add new SMTP user".
-9. Create a new SMTP user (I personally created a user named hello@semplaatsman.nl).
-10. Note down your SMTP details.
+6. (Optional) If you haven't received an API key, you can create one when opening the menu by clicking on the chevron, and selecting [API Security](https://app.eu.mailgun.com/settings/api_security). On this page you can create a new API key.
+7. Go to Send > Sending > Domain settings.
+8. Go to SMTP credentials.
+9. Click "Add new SMTP user".
+10. Create a new SMTP user (I personally created a user named hello@semplaatsman.nl).
+11. Note down your SMTP details.
 
 > 💡 The following section is used for adding your SMTP user to a personal inbox (in this case Gmail):
 
