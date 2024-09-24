@@ -1,5 +1,3 @@
-# Features
-
 semplaatsman.nl comes with several key features designed to create a modern, efficient, and user-friendly portfolio website:
 
 1. **Responsive Design**

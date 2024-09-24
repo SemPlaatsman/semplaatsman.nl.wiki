@@ -1,5 +1,3 @@
-# reCAPTCHA Setup
-
 ## Installation Guide
 
 1. Go to the [reCAPTCHA Admin Console](https://www.google.com/recaptcha/admin) and sign in with your Google account.

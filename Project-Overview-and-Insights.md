@@ -1,5 +1,3 @@
-# Project Overview and Insights
-
 semplaatsman.nl is a personal portfolio website that showcases modern web development practices and technologies. It's designed to be fully responsive, multilingual, and highly customizable.
 
 ## Key Features

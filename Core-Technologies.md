@@ -1,5 +1,3 @@
-# Core Technologies
-
 This project leverages several modern web technologies:
 
 ## Frontend Framework and Build Tools

@@ -1,5 +1,3 @@
-# Mailgun Setup
-
 ## Installation Guide
 
 1. Go to [Mailgun](https://www.mailgun.com/) and create an account.

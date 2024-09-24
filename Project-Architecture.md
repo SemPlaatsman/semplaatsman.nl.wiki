@@ -1,5 +1,3 @@
-# Project Architecture
-
 The semplaatsman.nl project consists of two main parts:
 1. The React application (frontend)
 2. External services for hosting, email, and content delivery

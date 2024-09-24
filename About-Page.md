@@ -1,5 +1,3 @@
-# About Page
-
 The About page serves as the landing page for the semplaatsman.nl portfolio website. It provides visitors with an immediate overview of the developer's professional identity and key skills.
 
 [![About mockup of semplaatsman.nl](./assets/about-mockup.webp)](https://semplaatsman.nl/)

@@ -1,5 +1,3 @@
-# Contact Page
-
 The Contact page provides visitors with a means to get in touch with the developer. It features a contact form, additional contact information, and a map showing the developer's location.
 
 [![Contact mockup of semplaatsman.nl](./assets/contact-mockup.png)](https://semplaatsman.nl/contact)

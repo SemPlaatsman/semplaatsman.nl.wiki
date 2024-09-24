@@ -1,5 +1,3 @@
-# Cloudflare Setup
-
 ## Installation Guide
 
 1. Go to [Cloudflare](https://www.cloudflare.com/) and create an account if you don't have one.

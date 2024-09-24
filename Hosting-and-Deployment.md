@@ -1,5 +1,3 @@
-# Hosting and Deployment
-
 The semplaatsman.nl portfolio uses a combination of services for hosting and deployment, providing a robust and efficient setup.
 
 ## Hosting Architecture

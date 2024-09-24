@@ -1,5 +1,3 @@
-# Pages
-
 The semplaatsman.nl portfolio website consists of four main pages, each serving a specific purpose in showcasing the developer's skills, experience, and projects. All pages share common elements that provide consistency and easy navigation throughout the site.
 
 1. [About Page](#about-page)

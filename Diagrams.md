@@ -1,5 +1,3 @@
-# Diagrams
-
 This page contains visual representations of the project's architecture and workflows.
 
 ## Hosting Architecture

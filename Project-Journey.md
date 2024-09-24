@@ -2,7 +2,7 @@
     <img src="./assets/how-did-we-get-here.png" alt="How Did We Get Here" />
 </p>
 
-# Project Journey
+---
 
 The development of semplaatsman.nl started with the desire for technical growth, skill development, and preparation for future professional challenges, and has grown into my favorite project thus far. This page outlines the key steps and decisions made during the project's evolution.
 

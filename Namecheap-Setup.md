@@ -1,5 +1,3 @@
-# Namecheap Setup
-
 ## Installation Guide
 
 > 💡 This assumes you've already bought a domain on Namecheap! See [How to choose a domain name: recommendations & tips](https://www.namecheap.com/guru-guides/how-to-choose-the-best-domain-name-dp/) for information about buying a domain on Namecheap.

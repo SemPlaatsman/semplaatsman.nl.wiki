@@ -1,5 +1,3 @@
-# Projects Page
-
 The Projects page showcases a collection of the developer's notable projects, providing visitors with an insight into their technical capabilities, creativity, and problem-solving skills.
 
 [![Projects mockup of semplaatsman.nl](./assets/projects-mockup.png)](https://semplaatsman.nl/projects)

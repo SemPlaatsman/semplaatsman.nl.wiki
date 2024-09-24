@@ -1,5 +1,3 @@
-# Challenges and Lessons Learned
-
 Throughout the development of semplaatsman.nl, various challenges provided valuable learning experiences. This page outlines some of the key obstacles faced and the lessons taken away from them.
 
 ## Challenge 1: MDX Integration Attempt

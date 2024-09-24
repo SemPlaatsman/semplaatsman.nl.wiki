@@ -1,5 +1,3 @@
-# Configuration and Customization
-
 This section guides you through the process of configuring and customizing the semplaatsman.nl portfolio for your own use.
 
 ## Initial Setup

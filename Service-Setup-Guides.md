@@ -1,5 +1,3 @@
-# Service Setup Guides
-
 This page provides an overview of the setup guides for each service used in the semplaatsman.nl project. These guides will help you configure and integrate the necessary services for your portfolio website.
 
 ## Available Setup Guides

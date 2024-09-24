@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the semplaatsman.nl Wiki! This wiki provides comprehensive documentation for the semplaatsman.nl project, a modern, fully responsive personal portfolio website built with React.
 
 This project showcases:

@@ -1,5 +1,3 @@
-# Resume Page
-
 The Resume page provides a comprehensive overview of the developer's professional experience, education, skills, and achievements in a structured, easy-to-read format.
 
 [![Resume mockup of semplaatsman.nl](./assets/resume-mockup.png)](https://semplaatsman.nl/resume)

@@ -1,5 +1,3 @@
-# GitHub Pages Setup
-
 > 💡 This guide assumes you've already followed the following two articles for connecting your domain to GitHub Pages:
 > - [Verifying your custom domain for GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages)
 > - [Managing a custom domain for your GitHub Pages site](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)

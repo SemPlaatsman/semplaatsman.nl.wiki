@@ -1,5 +1,3 @@
-# EmailJS Setup
-
 ## Installation Guide
 
 1. Go to [EmailJS](https://www.emailjs.com/) and create an account.

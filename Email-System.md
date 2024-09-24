@@ -1,5 +1,3 @@
-# Email System
-
 The semplaatsman.nl portfolio uses a sophisticated email system that provides multilingual support and obfuscates the developer's personal email address. This system integrates EmailJS, Mailgun, and Cloudflare Email Routing to handle form submissions and email communications efficiently.
 
 ## Email Architecture

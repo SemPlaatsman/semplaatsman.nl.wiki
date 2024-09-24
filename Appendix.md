@@ -1,5 +1,3 @@
-# Appendix
-
 This section provides additional resources and information to help you make the most of the semplaatsman.nl portfolio template.
 
 ## Glossary
