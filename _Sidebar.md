@@ -3,7 +3,7 @@
 * [Home](Home)
 * [Project Overview and Insights](Project-Overview-and-Insights)
   * [Project Journey](Project-Journey)
-  * [Challenges and Lessons Learned](Challenges-and-Lessons)
+  * [Challenges and Lessons](Challenges-and-Lessons)
 * [Getting Started](Getting-Started)
 * [Project Architecture](Project-Architecture)
 * [Core Technologies](Core-Technologies)
