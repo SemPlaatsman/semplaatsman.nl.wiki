@@ -22,4 +22,4 @@ semplaatsman.nl is a personal portfolio website that showcases modern web develo
 For a deeper dive into the project's journey and development insights, check out:
 
 - [Project Journey](Project-Journey)
-- [Challenges and Lessons Learned](Challenges-and-Lessons)
+- [Challenges and Lessons](Challenges-and-Lessons)
